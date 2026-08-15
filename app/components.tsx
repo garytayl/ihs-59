@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 export function Header() {
-  return <header className="site-header"><div className="container header-inner"><Link className="brand" href="/"><span>IHS</span><strong>59</strong></Link><nav aria-label="Main navigation"><Link href="/#about">About</Link><Link href="/competitions">Competitions</Link><Link href="/apply">Apply</Link><Link href="/#artists">Artists</Link><Link href="/#schedule">Schedule</Link><Link href="/#visit">Visit</Link></nav><Link className="header-cta" href="/#register">Register <span>↗</span></Link><button className="menu-button" aria-label="Open menu">Menu</button></div></header>;
+  return <header className="site-header"><div className="container header-inner"><Link className="brand" href="/"><span>IHS</span><strong>59</strong></Link><nav aria-label="Main navigation"><Link href="/#about">About</Link><Link href="/competitions">Competitions</Link><Link href="/apply">Apply</Link><Link href="/#artists">Artists</Link><Link href="/#schedule">Schedule</Link><Link href="/#visit">Visit</Link></nav><Link className="header-cta" href="/#register">Register <span>↗</span></Link><details className="mobile-menu"><summary>Menu</summary><div><Link href="/#about">About</Link><Link href="/competitions">Competitions</Link><Link href="/apply">Apply</Link><Link href="/#artists">Artists</Link><Link href="/#schedule">Schedule</Link><Link href="/#visit">Visit</Link></div></details></div></header>;
 }
 
 export function Footer() {

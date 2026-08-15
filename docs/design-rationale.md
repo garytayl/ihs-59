@@ -41,6 +41,12 @@ The mobile layout prioritizes readable editorial type, full-width actions, singl
 
 This phase shift is a core product idea. Before the event, the homepage supports awareness, applications, and registration. During the event, it becomes a field guide centered on current schedule information and changes.
 
+## Motion and interaction language
+
+Motion is based on breath, resonance, and performance preparation rather than generic technology effects. The opening sequence expands and contracts like a breath; orbit lines suggest sound radiating from a bell; the status ticker behaves like a live event signal; and sections arrive with restrained editorial reveals. The before/during/after switcher makes the phase-based content strategy tangible instead of merely describing it.
+
+Pointer-responsive calls to action, tactile competition rows, floating mobile hardware, and the continuous scroll indicator give the interface physical presence. Every animation has a reduced-motion fallback, and no essential content or navigation depends on animation completing.
+
 ## Precedent lessons reflected
 
 - **IHS 54:** Preserve the breadth of real event tasks, explain prices/policies before external checkout, and pair a responsive schedule with a later downloadable program.
